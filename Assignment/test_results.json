@@ -1,0 +1,137 @@
+[
+    {
+        "test_id": "TC001",
+        "scenario": "Return product",
+        "prompt": "How can I return a  product?",
+        "expected_keyword": "return",
+        "expected_type": "text",
+        "actual_response": "You can return the product within 7 days.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC002",
+        "scenario": "payment method",
+        "prompt": "Which payment method can I use?",
+        "expected_keyword": "payment",
+        "expected_type": "text",
+        "actual_response": "We accept all major payment methods.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC003",
+        "scenario": "order delivery",
+        "prompt": "When will my order be drlivered?",
+        "expected_keyword": "delivery",
+        "expected_type": "text",
+        "actual_response": "Your order is out for delivery.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC004",
+        "scenario": "product availability",
+        "prompt": "Is this product availabe in stock?",
+        "expected_keyword": "available",
+        "expected_type": "text",
+        "actual_response": "This product is currently available.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC005",
+        "scenario": "return policy",
+        "prompt": "What is your return policy?",
+        "expected_keyword": "return",
+        "expected_type": "text",
+        "actual_response": "Our return policy allows returns within 7 days.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC006",
+        "scenario": "refund status",
+        "prompt": "When will my refund arrive?",
+        "expected_keyword": "refund",
+        "expected_type": "text",
+        "actual_response": "Your refund will be processed soon.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC007",
+        "scenario": "refund time",
+        "prompt": "How long does a refund take?",
+        "expected_keyword": "refund",
+        "expected_type": "text",
+        "actual_response": "Your refund will arrive within 5 days.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC008",
+        "scenario": "order tracking",
+        "prompt": "How can i track my order?",
+        "expected_keyword": "tracking",
+        "expected_type": "text",
+        "actual_response": "Use the tracking link to track your order.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC009",
+        "scenario": "Cancel order",
+        "prompt": "Can I cancel track my order?",
+        "expected_keyword": "cancel",
+        "expected_type": "text",
+        "actual_response": "You can cancel your order before shipping.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC010",
+        "scenario": "delivery time",
+        "prompt": "How many days does delivery take?",
+        "expected_keyword": "delivery",
+        "expected_type": "text",
+        "actual_response": "Your delivery will take 3 to 5 days.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC011",
+        "scenario": "Exchange product",
+        "prompt": "Can I exchange my order?",
+        "expected_keyword": "cancel",
+        "expected_type": "text",
+        "actual_response": "You can exchange the product within 7 days.",
+        "execution_status": "FAIL"
+    },
+    {
+        "test_id": "TC012",
+        "scenario": "order confirmation",
+        "prompt": "How do I confirm my order?",
+        "expected_keyword": "confirmed",
+        "expected_type": "text",
+        "actual_response": "Your order has been confirmed.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC013",
+        "scenario": "Discount offer",
+        "prompt": "Are there any discount offers?",
+        "expected_keyword": "discount",
+        "expected_type": "text",
+        "actual_response": "We provide discount offers.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC014",
+        "scenario": "Customer support",
+        "prompt": "How can I contact customer support?",
+        "expected_keyword": "support",
+        "expected_type": "text",
+        "actual_response": "Contact our customer support team.",
+        "execution_status": "PASS"
+    },
+    {
+        "test_id": "TC015",
+        "scenario": "Payment failure",
+        "prompt": "Why did my payment fail?",
+        "expected_keyword": "failed",
+        "expected_type": "text",
+        "actual_response": "Your payment failed due to a bank issue.",
+        "execution_status": "PASS"
+    }
+]
